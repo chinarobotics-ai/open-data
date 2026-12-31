@@ -1,0 +1,51 @@
+name: Sync open data
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync public datasets
+        run: node scripts/sync-open-data.mjs
+
+      - name: Open or update pull request when data changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "No dataset or README changes."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          BRANCH="chore/sync-open-data"
+          git checkout -B "$BRANCH"
+          git add data README.md
+          git commit -m "Sync verified ChinaRobotics.ai open data"
+          git push --force-with-lease origin "$BRANCH"
+
+          EXISTING="$(gh pr list --base main --head "$BRANCH" --json number --jq '.[0].number // empty')"
+          if [ -n "$EXISTING" ]; then
+            gh pr edit "$EXISTING" --title "Sync verified ChinaRobotics.ai open data" --body "Automated weekly refresh of verified datasets and README tables from https://chinarobotics.ai."
+          else
+            gh pr create --base main --head "$BRANCH" --title "Sync verified ChinaRobotics.ai open data" --body "Automated weekly refresh of verified datasets and README tables from https://chinarobotics.ai."
+          fi

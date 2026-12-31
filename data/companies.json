@@ -1,0 +1,164 @@
+[
+  {
+    "manufacturer": "Unitree",
+    "chinese_name": "宇树",
+    "application": "Humanoids",
+    "product_or_system": "G1 and R1",
+    "evidence_label": "Unitree G1 specifications",
+    "evidence_url": "https://www.unitree.com/g1/",
+    "company_page_url": "https://chinarobotics.ai/companies/#unitree"
+  },
+  {
+    "manufacturer": "AGIBOT",
+    "chinese_name": "智元",
+    "application": "Humanoids",
+    "product_or_system": "X2 series",
+    "evidence_label": "AGIBOT X2 store",
+    "evidence_url": "https://store.agibot.com/products/x2-ultra",
+    "company_page_url": "https://chinarobotics.ai/companies/#agibot"
+  },
+  {
+    "manufacturer": "UBTECH",
+    "chinese_name": "优必选",
+    "application": "Humanoids",
+    "product_or_system": "Walker S2",
+    "evidence_label": "UBTECH Walker S2",
+    "evidence_url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2",
+    "company_page_url": "https://chinarobotics.ai/companies/#ubtech"
+  },
+  {
+    "manufacturer": "Geek+",
+    "chinese_name": "极智嘉",
+    "application": "Warehouse",
+    "product_or_system": "Goods-to-person robots",
+    "evidence_label": "DHL New Zealand",
+    "evidence_url": "https://www.dhl.com/nz-en/home/press/press-archive/2025/dhl-supply-chain-strengthens-dhl-health-logistics-network-by-adding-new-zealands-most-advanced-life-sciences-and-healthcare.html",
+    "company_page_url": "https://chinarobotics.ai/companies/#geekplus"
+  },
+  {
+    "manufacturer": "Hai Robotics",
+    "chinese_name": "海柔创新",
+    "application": "Warehouse",
+    "product_or_system": "HaiPick System 3",
+    "evidence_label": "Arvato Italy",
+    "evidence_url": "https://arvato.com/success-stories/partner-success-story-hai-robotics",
+    "company_page_url": "https://chinarobotics.ai/companies/#hai"
+  },
+  {
+    "manufacturer": "Libiao Robotics",
+    "chinese_name": "立镖机器人",
+    "application": "Warehouse",
+    "product_or_system": "T-sorters",
+    "evidence_label": "THG Fulfil",
+    "evidence_url": "https://www.thgingenuity.com/resources/press-releases/thg-fulfil-libiao-robotics-peak-volume-growth",
+    "company_page_url": "https://chinarobotics.ai/companies/#libiao"
+  },
+  {
+    "manufacturer": "Quicktron",
+    "chinese_name": "快仓",
+    "application": "Warehouse",
+    "product_or_system": "Autonomous mobile robots",
+    "evidence_label": "Radial Europe",
+    "evidence_url": "https://www.radial.com/eur/insights/299-robots-to-amplify-the-human-potential",
+    "company_page_url": "https://chinarobotics.ai/companies/#quicktron"
+  },
+  {
+    "manufacturer": "XPENG",
+    "chinese_name": "小鹏",
+    "application": "Humanoids",
+    "product_or_system": "IRON",
+    "evidence_label": "XPENG AI Day",
+    "evidence_url": "https://www.xpeng.com/pressroom/news/01a22a694384a1e838d68a02a211027c",
+    "company_page_url": "https://chinarobotics.ai/companies/#xpeng"
+  },
+  {
+    "manufacturer": "Pudu Robotics",
+    "chinese_name": "普渡",
+    "application": "Service",
+    "product_or_system": "BG1 and D9",
+    "evidence_label": "Pudu Robotics at GITEX",
+    "evidence_url": "https://www.pudurobotics.com/en/news/pudu-robotics-gitex-global-2026-d9-smart-mall-en",
+    "company_page_url": "https://chinarobotics.ai/companies/#pudu"
+  },
+  {
+    "manufacturer": "Roborock",
+    "chinese_name": "石头科技",
+    "application": "Service",
+    "product_or_system": "Saros Rover",
+    "evidence_label": "Roborock at CES",
+    "evidence_url": "https://newsroom.roborock.com/gl/news/ces-2026-roborock-releases-the-world-s-first-robotic-vacuum-with-wheel-leg-architecture-as-it-joins-hands-with-real-madrid-football-club-",
+    "company_page_url": "https://chinarobotics.ai/companies/#roborock"
+  },
+  {
+    "manufacturer": "DEEP Robotics",
+    "chinese_name": "云深处",
+    "application": "Inspection",
+    "product_or_system": "X30 quadruped",
+    "evidence_label": "DEEP Robotics",
+    "evidence_url": "https://www.deeprobotics.cn/en/news/detail/49.html",
+    "company_page_url": "https://chinarobotics.ai/companies/#deep"
+  },
+  {
+    "manufacturer": "DOBOT",
+    "chinese_name": "越疆",
+    "application": "Industrial",
+    "product_or_system": "CRH Series",
+    "evidence_label": "DOBOT in Frankfurt",
+    "evidence_url": "https://www.dobot-robots.com/insights/news/dobot-unveils-three-new-products-at-its-2026-robotics-ecosystem-conference.html",
+    "company_page_url": "https://chinarobotics.ai/companies/#dobot"
+  },
+  {
+    "manufacturer": "DJI Agriculture",
+    "chinese_name": "大疆农业",
+    "application": "Agriculture",
+    "product_or_system": "Agras T55",
+    "evidence_label": "DJI Agriculture",
+    "evidence_url": "https://www.dji.com/media-center/announcements/dji-release-agri-drone-t100st70t55",
+    "company_page_url": "https://chinarobotics.ai/companies/#dji"
+  },
+  {
+    "manufacturer": "Galbot",
+    "chinese_name": "银河通用",
+    "application": "Embodied AI",
+    "product_or_system": "Galbot G1",
+    "evidence_label": "Galbot G1 product page",
+    "evidence_url": "https://www.galbot.com/g1/",
+    "company_page_url": "https://chinarobotics.ai/companies/#galbot"
+  },
+  {
+    "manufacturer": "X Square Robot",
+    "chinese_name": "自变量机器人",
+    "application": "Embodied AI",
+    "product_or_system": "Quanta X1 Pro",
+    "evidence_label": "X Square Robot product documentation",
+    "evidence_url": "https://x2robot.com/en/docs/quantax1pro/v1/product-introduction/product-overview",
+    "company_page_url": "https://chinarobotics.ai/companies/#x-square"
+  },
+  {
+    "manufacturer": "RobotEra",
+    "chinese_name": "星动纪元",
+    "application": "Humanoids",
+    "product_or_system": "L7",
+    "evidence_label": "RobotEra L7 listing",
+    "evidence_url": "https://www.robotera.com/application.html",
+    "company_page_url": "https://chinarobotics.ai/companies/#robotera"
+  },
+  {
+    "manufacturer": "Astribot",
+    "chinese_name": "星尘智能",
+    "application": "Embodied AI",
+    "product_or_system": "Astribot S1",
+    "evidence_label": "Astribot S1 listing",
+    "evidence_url": "https://www.astribot.com/index.html",
+    "company_page_url": "https://chinarobotics.ai/companies/#astribot"
+  },
+  {
+    "manufacturer": "MagicLab",
+    "chinese_name": "魔法原子",
+    "application": "Humanoids",
+    "product_or_system": "MagicBot Z1",
+    "evidence_label": "MagicLab MagicBot Z1 product page",
+    "evidence_url": "https://www.magiclab.top/z1",
+    "company_page_url": "https://chinarobotics.ai/companies/#magiclab"
+  }
+]
