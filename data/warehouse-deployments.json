@@ -1,0 +1,62 @@
+[
+  {
+    "operator": "THG Fulfil",
+    "site": "Manchester, ICON2",
+    "country": "United Kingdom",
+    "supplier": "Libiao Robotics",
+    "workflow": "Parcel sorting",
+    "reported_scope": "The site used 430 T-sorters and 80 integrated 3D sorters. THG reported a peak of 221,491 items in 24 hours.",
+    "evidence_type": "Operating results",
+    "evidence_date": "2026-12-10",
+    "source_url": "https://www.thgingenuity.com/resources/press-releases/thg-fulfil-libiao-robotics-peak-volume-growth",
+    "page_url": "https://chinarobotics.ai/warehouse-robotics/#manchester"
+  },
+  {
+    "operator": "Radial Europe",
+    "site": "Groningen",
+    "country": "Netherlands",
+    "supplier": "Quicktron",
+    "workflow": "Mobile picking",
+    "reported_scope": "The operator describes 299 autonomous mobile robots at the Groningen facility.",
+    "evidence_type": "Installation reported",
+    "evidence_date": null,
+    "source_url": "https://www.radial.com/eur/insights/299-robots-to-amplify-the-human-potential",
+    "page_url": "https://chinarobotics.ai/warehouse-robotics/#groningen"
+  },
+  {
+    "operator": "Arvato",
+    "site": "Beauty retail facility",
+    "country": "Italy",
+    "supplier": "Hai Robotics",
+    "workflow": "Case handling",
+    "reported_scope": "Arvato describes HaiPick System 3 with a design capacity above 3,000 totes per hour.",
+    "evidence_type": "Installation reported",
+    "evidence_date": null,
+    "source_url": "https://arvato.com/success-stories/partner-success-story-hai-robotics",
+    "page_url": "https://chinarobotics.ai/warehouse-robotics/#italy"
+  },
+  {
+    "operator": "DHL Supply Chain",
+    "site": "Auckland, Te Kapua",
+    "country": "New Zealand",
+    "supplier": "Geek+",
+    "workflow": "Goods to person",
+    "reported_scope": "DHL reported 41 Geek+ robots at the Te Kapua facility.",
+    "evidence_type": "Facility opening",
+    "evidence_date": "2025-10-31",
+    "source_url": "https://www.dhl.com/nz-en/home/press/press-archive/2025/dhl-supply-chain-strengthens-dhl-health-logistics-network-by-adding-new-zealands-most-advanced-life-sciences-and-healthcare.html",
+    "page_url": "https://chinarobotics.ai/warehouse-robotics/#auckland"
+  },
+  {
+    "operator": "DHL Supply Chain",
+    "site": "South-west Sydney",
+    "country": "Australia",
+    "supplier": "Hai Robotics",
+    "workflow": "Storage and retrieval",
+    "reported_scope": "DHL reported 12 automated storage and retrieval robots and five goods-to-person picking stations.",
+    "evidence_type": "Installation reported",
+    "evidence_date": "2026-10-21",
+    "source_url": "https://www.dhl.com/au-en/home/press/press-archive/2026/dhl-supply-chain-deploys-advanced-automation-at-life-sciences-and-healthcare-facility-in-new-south-wales.html",
+    "page_url": "https://chinarobotics.ai/warehouse-robotics/#sydney"
+  }
+]

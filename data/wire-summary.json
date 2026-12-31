@@ -1,0 +1,37 @@
+{
+  "source": "https://chinarobotics.ai/wire.json",
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "total_items": 530,
+  "total_companies": 362,
+  "latest_item_date": "2026-12-31",
+  "earliest_item_date": "2026-12-17",
+  "sectors": {
+    "Embodied AI": 115,
+    "Industrial": 88,
+    "Humanoids": 86,
+    "Components": 65,
+    "Service": 52,
+    "Drones": 48,
+    "Warehouse": 24,
+    "Medical": 19,
+    "Mobility": 19,
+    "Quadrupeds": 14
+  },
+  "events": {
+    "Research": 146,
+    "Orders": 103,
+    "Funding": 53,
+    "Data": 44,
+    "Deployment": 38,
+    "Product": 27,
+    "Policy": 26,
+    "Agreement": 24,
+    "Demo": 23,
+    "Price": 14,
+    "Software": 12,
+    "Earnings": 8,
+    "Acquisition": 7,
+    "Open source": 5
+  }
+}
